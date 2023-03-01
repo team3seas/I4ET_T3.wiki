@@ -1,0 +1,22 @@
+Industry 4.0 Enabling Technologies Group Project
+
+Group 3:
+Members of the group
+Musaab Hisham Hamed Ahmed
+Abdoul-Malik Bakari
+Kaung Myat Noe Aung
+Edfi Rahmat Diko
+
+Project title: Smart HVAC (Heating, Ventilation, and Air Conditioning) system for a yacht VIP room.
+Brief description of the selected project
+  The project goal is to design an intelligent system that should provide ambient temperature between (17 to 25 ֩C at 50% Relative Humidity) to a VIP room on a yacht by heating or by air conditioner system. To save energy the air conditioning/ heating system will be activated if a human is coming to the entrance. The system can also detect the C level in the room. 
+
+Required Sensors:
+temperature Sensor: To provide the ambient temperature in the room
+RH Sensor: To calculate the humidity in the air.
+ultrasound Sensor / Passive Infrared Sensor:  To measure the distance between the entrance door and the human entraining / detect the presence of a human being inside the VIP room.
+oGas Sensor: To measure the C concentration in the room.
+
+Required Actuators:
+o2 LED Lights: To present the AC and the Fan systems.
+o1 Buzzer: To present the C threshold level.
