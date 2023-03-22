@@ -1,0 +1,1 @@
+[TEAM 3 Communication Archetecture](<a href="https://ibb.co/4SJVVzm"><img src="https://i.ibb.co/7pb11PY/LAYERS.png" alt="LAYERS" border="0"></a>)
