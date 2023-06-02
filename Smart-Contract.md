@@ -1,17 +1,14 @@
 Case Scenario: Recording and Paying for Maintenance Services
 
 Actors:
-
 Yacht Owner
 Maintenance Service Provider
 
 Goal:
-
 The goal of this use case is to enable the yacht owner to securely record and pay for maintenance services provided by the maintenance service provider.
 
 
 Steps:
-
 The running hours of the system are recorded on the block chain.
 The yacht owner initiates a request for maintenance service based on the running hours.
 The maintenance service provider performs the necessary maintenance tasks on the HVAC system.
