@@ -1,13 +1,15 @@
-1. Introduction
-The rapid advancement of enabling technologies in Industrial 4.0 has revolutionized the maritime and shipbuilding sectors. Sensing and Actuation Networks, Cloud and Edge Computing, Cyber-Physical Systems, Augmented, Mixed, and Virtual Reality, Blockchain, Unmanned Vehicles, and Information Management Systems offer unprecedented opportunities for efficiency, productivity, and innovation.
-This report focuses on the integration of blockchain technology within these sectors, highlighting its impact and relevance in Industrial 4.0. Blockchain brings enhanced transparency, traceability, and decentralized trust, improving operational efficiency and streamlining processes. It ensures secure and immutable recording of data, reducing the risk of fraud, errors, and disputes.
-By leveraging blockchain, stakeholders in the maritime and shipbuilding sectors achieve improved transparency and traceability throughout the value chain. Additionally, it enables secure and efficient information management systems, facilitating collaboration and optimized decision-making.
-The integration of blockchain technology holds immense potential for revolutionizing operations, enhancing productivity, and driving innovation. It empowers these sectors to remain competitive, agile, and future proof in the dynamic landscape of Industrial 4.0. 
-
-2. Objectives
-2.1 Objective of the Study
-This study aims to assess the implications of Industry 4.0 technologies on information management systems in the maritime industry. It will explore the security considerations associated with cloud and edge computing, as well as the use of blockchain, and provide guidance for the practical implementation of smart contracts using blockchain technology. The objective is to provide insights and recommendations for effectively adopting and securing Industry 4.0 technologies in maritime industry applications.
-
-2.2 Motivation and Objective of the Report 
-The motivation of this report is to address the challenges related to maintaining accurate maintenance records for HVAC systems in yachts, specifically as implemented in the ICPS assignment. In practical situations, there is a risk of tampering with these records by manipulating the running hours of the system, which can lead to inaccurate maintenance schedules and potential equipment failures. Additionally, there is a need to balance the level of information shared, as excessive details may compromise privacy and security.
-To overcome these challenges, the report proposes the implementation of a smart contract-based maintenance system specifically for the HVAC system in yachts. By leveraging blockchain technology and smart contracts, the system aims to ensure the integrity of maintenance records by securely recording the running hours of the HVAC system. This eliminates the risk of tampering and provides a transparent and verifiable method for recording and paying for maintenance services. The motivation behind this approach is to enhance the efficiency, accuracy, and trustworthiness of the maintenance process for the implemented HVAC system in yachts, ultimately improving the overall performance and reliability of these systems.
+Actors:
+Yacht Owner
+Maintenance Service Provider
+Goal:
+The goal of this use case is to enable the yacht owner to securely record and pay for maintenance services provided by the maintenance service provider.
+Steps:
+The running hours of the system are recorded on the block chain.
+The yacht owner initiates a request for maintenance service based on the running hours.
+The maintenance service provider performs the necessary maintenance tasks on the HVAC system.
+As the maintenance service provider completes the service, the running hours of the HVAC system are automatically recorded and stored in the blockchain.
+The maintenance service provider generates an invoice for the service and submits it to the yacht owner but here is fixed.
+The yacht owner reviews the invoice and, if satisfied, approves the payment.
+The payment is executed through the smart contract, transferring the agreed-upon amount from the yacht owner's account to the maintenance service provider's account.
+Expected Result:
+The use case enables the secure and transparent recording of maintenance activities and running hours, as well as the seamless payment for services rendered. It reduces the risk of tampering with maintenance records, improves accuracy in scheduling future maintenance, and fosters trust between the yacht owner and the maintenance service provider.
